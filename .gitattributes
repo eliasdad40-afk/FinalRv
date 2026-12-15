@@ -154,6 +154,7 @@ Packages/packages-lock.json linguist-generated
 
 # Executable/Installer
 *.apk                   lfs
+BrechaRV.apk            -filter -diff -merge -text
 *.exe                   lfs
 
 # Documents
