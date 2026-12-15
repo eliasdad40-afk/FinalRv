@@ -1,0 +1,12 @@
+newmtl DronCasco
+Kd 0.588 0.608 0.667
+d 1
+
+newmtl DronCristal
+Kd 0.431 0.902 1.000
+d 1
+
+newmtl DronLuz
+Kd 1.000 0.471 0.235
+d 1
+

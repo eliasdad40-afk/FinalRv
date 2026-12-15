@@ -1,0 +1,16 @@
+newmtl PortalMarco
+Kd 0.235 0.251 0.282
+d 1
+
+newmtl PortalEnergia
+Kd 0.471 1.000 0.549
+d 1
+
+newmtl PortalPuas
+Kd 0.118 0.125 0.149
+d 1
+
+newmtl PortalBase
+Kd 0.176 0.188 0.216
+d 1
+

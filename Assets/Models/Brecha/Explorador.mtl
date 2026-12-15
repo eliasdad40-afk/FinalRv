@@ -1,0 +1,12 @@
+newmtl AlienPiel
+Kd 0.431 0.784 0.353
+d 1
+
+newmtl AlienOjo
+Kd 0.059 0.059 0.078
+d 1
+
+newmtl AlienLuz
+Kd 1.000 0.902 0.314
+d 1
+

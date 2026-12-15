@@ -1,0 +1,8 @@
+newmtl NucleoCuerpo
+Kd 1.000 0.235 0.431
+d 1
+
+newmtl NucleoAnillo
+Kd 0.196 0.204 0.235
+d 1
+

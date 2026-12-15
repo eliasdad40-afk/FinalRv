@@ -1,0 +1,12 @@
+newmtl ArmaCuerpo
+Kd 0.216 0.227 0.259
+d 1
+
+newmtl ArmaMetal
+Kd 0.510 0.525 0.569
+d 1
+
+newmtl ArmaPlasma
+Kd 0.314 0.941 1.000
+d 1
+

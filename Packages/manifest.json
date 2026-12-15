@@ -8,6 +8,8 @@
     "com.unity.timeline": "6.6.0",
     "com.unity.ugui": "2.6.0",
     "com.unity.visualscripting": "1.9.12",
+    "com.unity.xr.arcore": "file:T:/proyectos/RA/Library/PackageCache/com.unity.xr.arcore@48fb51f3ca76",
+    "com.unity.xr.arfoundation": "file:T:/proyectos/RA/Library/PackageCache/com.unity.xr.arfoundation@d57b0b4d336a",
     "com.unity.modules.accessibility": "1.0.0",
     "com.unity.modules.adaptiveperformance": "1.0.0",
     "com.unity.modules.ai": "1.0.0",
