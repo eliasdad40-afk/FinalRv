@@ -127,6 +127,8 @@ Packages/packages-lock.json linguist-generated
 *.iff                   lfs
 *.jpeg                  lfs
 *.jpg                   lfs
+Assets/Targets/PosterPortal.jpg -filter -diff -merge -text
+Assets/Targets/PosterEstacion.jpg -filter -diff -merge -text
 *.pict                  lfs
 *.png                   lfs
 *.psd                   lfs
